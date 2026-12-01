@@ -1,0 +1,72 @@
+{
+  "repo": "MSI-GE-GP-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "MSI GE GP",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI GE GP (7 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "msi",
+    "ge",
+    "gp"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE62 2QD MS-16J2",
+      "slug": "msi-ge62-2qd-ms-16j2-efi",
+      "title_en": "MSI GE62 2QD MS-16J2",
+      "folder": "MSI-GE62-2QD-MS-16J2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE62 GP62 6QC_6QD_6QE_VR_6RV_6QF_6RF",
+      "slug": "msi-ge62-gp62-6qc-6qd-6qe-vr-6rv-6qf-6rf-efi",
+      "title_en": "MSI GE62 GP62 6QC 6QD 6QE VR 6RV 6QF 6RF",
+      "folder": "MSI-GE62-GP62-6QC-6QD-6QE-VR-6RV-6QF-6RF",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE63VR 7RF MS-16P1",
+      "slug": "msi-ge63vr-7rf-ms-16p1-efi",
+      "title_en": "MSI GE63VR 7RF MS-16P1",
+      "folder": "MSI-GE63VR-7RF-MS-16P1",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE70_2PE_2OC_2OD_2OE MS-1757",
+      "slug": "msi-ge70-2pe-2oc-2od-2oe-ms-1757-efi",
+      "title_en": "MSI GE70 2PE 2OC 2OD 2OE MS-1757",
+      "folder": "MSI-GE70-2PE-2OC-2OD-2OE-MS-1757",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE75 Raider 10SGS MS-17E9",
+      "slug": "msi-ge75-raider-10sgs-ms-17e9-efi",
+      "title_en": "MSI GE75 Raider 10SGS MS-17E9",
+      "folder": "MSI-GE75-Raider-10SGS-MS-17E9",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GE76 GP76 MS-17K2",
+      "slug": "msi-ge76-gp76-ms-17k2-efi",
+      "title_en": "MSI GE76 GP76 MS-17K2",
+      "folder": "MSI-GE76-GP76-MS-17K2",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/MSI/GE & GP/GP65 Leopard 9SD MS-16U1",
+      "slug": "msi-gp65-leopard-9sd-ms-16u1-efi",
+      "title_en": "MSI GP65 Leopard 9SD MS-16U1",
+      "folder": "MSI-GP65-Leopard-9SD-MS-16U1",
+      "version": "1.0.8"
+    }
+  ]
+}
