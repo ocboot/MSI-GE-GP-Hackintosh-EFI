@@ -4,7 +4,7 @@
   "platform": "Intel",
   "device_type": "Laptop",
   "display_name": "MSI GE GP",
-  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for MSI GE GP (7 models) — https://ocboot.com",
+  "description": "OpenCore EFI configurations for MSI GE GP Hackintosh.",
   "topics": [
     "hackintosh",
     "opencore",
